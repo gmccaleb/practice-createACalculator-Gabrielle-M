@@ -27,9 +27,9 @@ function findMin(numbers){
 
 // ● Random Number Generator: Generate a random integer within a specified range.
 function createRandomNum(max, min){
-    return Math.abs(Math.floor(Math.random() * (max - min) + max));
+    return Math.abs(Math.floor(Math.random() * (max - min) + min));
 }
-console.log(createRandomNum(1, 50));
+
 
 // ● Custom Rounding: Round a number to a specified number of decimal places.
 function roundNumber(num, precision){
@@ -40,7 +40,7 @@ function roundNumber(num, precision){
     return floor + decimal;
 }
 
-console.log(roundNumber(7.854456636, 2)); 
+
 // Step-by-Step Tasks:
 // 1. Write a function for each operation listed above using the Math
 // module.
@@ -49,11 +49,19 @@ console.log(roundNumber(7.854456636, 2));
 // where the user can select an operation and input the required values.
 // 4. Test the calculator by performing the following:
 // ● Find the absolute value of -45.67.
+console.log(`The absolute value of -45.67 is ${calculateAbsValue(-45.67)}`);
 // ● Raise 5 to the power of 3.
+console.log(`5 to the power of 3 is ${calculatePower(5, 3)}`);
 // ● Calculate the square root of 144.
-// ● Determine the largest and smallest values from [3, 78, -12,
-// 0.5, 27].
+console.log(`The square root of 144 is ${calculateSquareRoot(144)}`);
+// ● Determine the largest and smallest values from [3, 78, -12, 0.5, 27].
+console.log(`The max value is ${findMax([3, 78, -12, 0.5, 27])} and the min value is ${findMin([3, 78, -12, 0.5, 27])}`);
 // ● Generate a random number between 1 and 5
+console.log(`Random number between 1 and 5 is ${createRandomNum(5, 1)}`);
+
+
+
+
 let input = require('readline-sync');
 
 
